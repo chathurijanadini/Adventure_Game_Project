@@ -265,7 +265,7 @@ class LoginScene(Scene):
         username = self.username_input.value.strip()
         password = self.password_input.value
         if not username or not password:
-            self.message = "Please enter both username and password."
+            self.message = "Please enter username and password."
             return
 
         ok, msg = storage.verify_login(username, password)
